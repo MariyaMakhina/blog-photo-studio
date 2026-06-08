@@ -17,7 +17,7 @@
 - Git
 
 ## 📸 Скриншоты
-<img width="1224" height="923" alt="image" src="https://github.com/user-attachments/assets/1ddaf5a6-1418-4987-b220-c8f2226fc7ce" />
+<img width="1224" height="889" alt="image" src="https://github.com/user-attachments/assets/9746f655-3ba6-4afa-99f0-cfeb7b500096" />
 <img width="1224" height="923" alt="image" src="https://github.com/user-attachments/assets/a623e25c-be3c-4e73-83e1-01c389fe8621" />
 <img width="1062" height="704" alt="дашборд" src="https://github.com/user-attachments/assets/bd87fb8d-568c-49d2-ba8d-b688f0e31f3d" />
 
