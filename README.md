@@ -24,7 +24,7 @@
 
 ## 🌐 Демо
 
-🔗 [Ссылка на работающий сайт] ((https://mariyamakhina.ru/photo_studio/))
+🔗 https://mariyamakhina.ru/photo_studio/
 
 ## 👤 Контакты
 
